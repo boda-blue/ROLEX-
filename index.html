@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CHRONOS | Ultra-Luxury Timepieces</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+  <link rel="stylesheet" href="index.css"/>
+  <link rel="stylesheet" href="product.css"/>
+  <link rel="stylesheet" href="Auth.css"/></head>
+<body>
+
+  <!-- ══ LOADER ══ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">CHRONOS</div>
+      <div class="loader-bar"><span></span></div>
+      <p class="loader-sub">Crafting Timeless Excellence</p>
+    </div>
+  </div>
+
+  <!-- ══ PROGRESS BAR ══ -->
+  <div id="progressBar"></div>
+
+  <!-- ══ CURSOR ══ -->
+  <div id="cursorDot"></div>
+  <div id="cursorRing"></div>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo"><i class="fas fa-crown"></i> CHRONOS</a>
+      <ul class="nav-links">
+        <li><a href="#home"         class="nav-link active">Home</a></li>
+        <li><a href="#collection"   class="nav-link">Collection</a></li>
+        <li><a href="#about"        class="nav-link">Heritage</a></li>
+        <li><a href="#features"     class="nav-link">Craftsmanship</a></li>
+        <li><a href="#stats"        class="nav-link">Legacy</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact"      class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#collection" class="nav-cta">Discover</a>
+      <div id="navAuthArea"></div>
+      <a href="basket.html" class="nav-basket" id="navBasket">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="basket-count" id="basketCount">0</span>
+      </a>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- ══ MOBILE MENU ══ -->
+  <div id="mobileMenu">
+    <ul>
+      <li><a href="#home"         class="mob-link">Home</a></li>
+      <li><a href="#collection"   class="mob-link">Collection</a></li>
+      <li><a href="#about"        class="mob-link">Heritage</a></li>
+      <li><a href="#features"     class="mob-link">Craftsmanship</a></li>
+      <li><a href="#stats"        class="mob-link">Legacy</a></li>
+      <li><a href="#testimonials" class="mob-link">Reviews</a></li>
+      <li><a href="#contact"      class="mob-link">Contact</a></li>
+      <li id="mobAuthArea"></li>
+    </ul>
+    <div class="mob-social">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       HERO SECTION
+  ══════════════════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-bg-inner" id="heroBgWrap">
+        <img id="heroBg"
+          src="https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?w=1920&q=90&auto=format&fit=crop"
+          alt="Luxury watch background"/>
+      </div>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <span class="hero-tag"><i class="fas fa-gem"></i>&nbsp; Est. 1905 &nbsp;·&nbsp; Swiss Excellence</span>
+      <h1 class="hero-title">
+        <span class="ht-line">Beyond</span>
+        <span class="ht-line gold">Time</span>
+        <span class="ht-line">Itself</span>
+      </h1>
+      <p class="hero-sub">
+        Where Precision Meets Eternal Elegance.<br>
+        Handcrafted for those who demand perfection.
+      </p>
+      <div class="hero-btns">
+        <a href="#collection" class="btn-gold">Explore Collection <i class="fas fa-arrow-right"></i></a>
+        <a href="#about"      class="btn-ghost">Our Heritage</a>
+      </div>
+    </div>
+    <div class="scroll-hint"><div class="sh-line"></div><span>Scroll</span></div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       COLLECTION — 12 WATCHES
+  ══════════════════════════════════════ -->
+  <section id="collection" class="section collection">
+    <div class="container">
+
+      <div class="sec-head" data-aos="fade-up">
+        <p class="sec-tag"><i class="fas fa-star"></i> Featured Collection</p>
+        <h2 class="sec-title">Masterpieces of <em>Time</em></h2>
+        <p class="sec-desc">Each timepiece is a testament to over a century of Swiss watchmaking mastery, crafted for the discerning few.</p>
+      </div>
+
+      <div class="grid-watches">
+
+        <!-- 1 -->
+        <article class="wcard" data-id="1" data-aos="fade-up" data-aos-delay="0">
+          <span class="wbadge">New Arrival</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1539874754764-5a96559165b0?w=600&q=90&auto=format&fit=crop" alt="Submariner Elite" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=1">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Submariner Series</p>
+            <h3 class="wname">Submariner Elite</h3>
+            <p class="wdesc">Oystersteel case, 41mm, waterproof to 300m. The icon reinvented.</p>
+            <div class="wfoot"><span class="wprice">$42,500</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 2 FEATURED -->
+        <article class="wcard wcard-big" data-id="2" data-aos="fade-up" data-aos-delay="60">
+          <span class="wbadge gold">Signature</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=700&q=90&auto=format&fit=crop" alt="Perpetual Monarch" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=2">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Day-Date Prestige</p>
+            <h3 class="wname">Perpetual Monarch</h3>
+            <p class="wdesc">18ct gold case, diamond-set bezel. Worn by presidents. Chosen by legends.</p>
+            <div class="wfoot"><span class="wprice">$89,000</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="wcard" data-id="3" data-aos="fade-up" data-aos-delay="120">
+          <span class="wbadge green">Limited</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1508057198894-247b23fe5ade?w=600&q=90&auto=format&fit=crop" alt="Explorer Noir" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=3">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Explorer Series</p>
+            <h3 class="wname">Explorer Noir</h3>
+            <p class="wdesc">Black ceramic bezel, matte dial. Built for those who conquer the impossible.</p>
+            <div class="wfoot"><span class="wprice">$31,200</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="wcard" data-id="4" data-aos="fade-up" data-aos-delay="0">
+          <span class="wbadge">Classic</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=90&auto=format&fit=crop" alt="Datejust Ivory" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=4">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Datejust Series</p>
+            <h3 class="wname">Datejust Ivory</h3>
+            <p class="wdesc">Mother-of-pearl dial, Jubilee bracelet. Timeless. Always flawless.</p>
+            <div class="wfoot"><span class="wprice">$28,750</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="wcard" data-id="5" data-aos="fade-up" data-aos-delay="60">
+          <span class="wbadge">Exclusive</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=600&q=90&auto=format&fit=crop" alt="Yacht-Master Gold" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=5">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Yacht-Master Series</p>
+            <h3 class="wname">Yacht-Master Gold</h3>
+            <p class="wdesc">18ct yellow gold, bidirectional bezel. Luxury on the open water.</p>
+            <div class="wfoot"><span class="wprice">$67,900</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="wcard" data-id="6" data-aos="fade-up" data-aos-delay="120">
+          <span class="wbadge green">Rare</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=600&q=90&auto=format&fit=crop" alt="GMT Master Jade" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=6">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">GMT-Master Series</p>
+            <h3 class="wname">GMT Master Jade</h3>
+            <p class="wdesc">Emerald green ceramic, dual timezone. The watch of world-class travelers.</p>
+            <div class="wfoot"><span class="wprice">$55,300</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="wcard" data-id="7" data-aos="fade-up" data-aos-delay="0">
+          <span class="wbadge gold">Prestige</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1585123334904-845d60e97b29?w=600&q=90&auto=format&fit=crop" alt="Sky-Dweller Rose" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=7">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Sky-Dweller Series</p>
+            <h3 class="wname">Sky-Dweller Rose</h3>
+            <p class="wdesc">18ct Everose gold, annual calendar, dual timezone. First class, always.</p>
+            <div class="wfoot"><span class="wprice">$73,200</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 8 FEATURED -->
+        <article class="wcard wcard-big" data-id="8" data-aos="fade-up" data-aos-delay="60">
+          <span class="wbadge">Heritage</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1627123424574-724758594785?w=700&q=90&auto=format&fit=crop" alt="Milgauss Phantom" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=8">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Milgauss Series</p>
+            <h3 class="wname">Milgauss Phantom</h3>
+            <p class="wdesc">Anti-magnetic to 1,000 gauss. Black Z-Blue dial. Built for scientists, chosen by collectors.</p>
+            <div class="wfoot"><span class="wprice">$38,900</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="wcard" data-id="9" data-aos="fade-up" data-aos-delay="120">
+          <span class="wbadge green">Limited</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=600&q=90&auto=format&fit=crop" alt="Cosmograph Daytona" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=9">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Cosmograph Series</p>
+            <h3 class="wname">Cosmograph Daytona</h3>
+            <p class="wdesc">Platinum case, ceramic bezel, panda dial. The legend of motorsport, reborn.</p>
+            <div class="wfoot"><span class="wprice">$92,000</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="wcard" data-id="10" data-aos="fade-up" data-aos-delay="0">
+          <span class="wbadge">Bespoke</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1548171915-e79a380a2a4b?w=600&q=90&auto=format&fit=crop" alt="Pearlmaster" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=10">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Pearlmaster Series</p>
+            <h3 class="wname">Pearlmaster Ivory</h3>
+            <p class="wdesc">Diamond-set bezel, mother-of-pearl dial. Feminine power. Eternal grace.</p>
+            <div class="wfoot"><span class="wprice">$64,500</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 11 -->
+        <article class="wcard" data-id="11" data-aos="fade-up" data-aos-delay="60">
+          <span class="wbadge">New</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?w=600&q=90&auto=format&fit=crop" alt="Explorer Midnight" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=11">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Explorer II Series</p>
+            <h3 class="wname">Explorer Midnight</h3>
+            <p class="wdesc">Orange 24-hour bezel, white lacquer dial. Engineered for polar explorers.</p>
+            <div class="wfoot"><span class="wprice">$33,750</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+        <!-- 12 -->
+        <article class="wcard" data-id="12" data-aos="fade-up" data-aos-delay="120">
+          <span class="wbadge green">Rare</span>
+          <div class="wphoto">
+            <img src="https://images.unsplash.com/photo-1606744824163-985d376605aa?w=600&q=90&auto=format&fit=crop" alt="Deepsea Challenger" loading="lazy"/>
+            <div class="wphoto-hover"><a href="product.html?id=12">View Details</a></div>
+          </div>
+          <div class="winfo">
+            <p class="wcat">Sea-Dweller Series</p>
+            <h3 class="wname">Deepsea Challenger</h3>
+            <p class="wdesc">Waterproof to 3,900m. Helium escape valve. The deepest dive watch ever made.</p>
+            <div class="wfoot"><span class="wprice">$49,800</span><button class="wheart"><i class="fas fa-heart"></i></button></div>
+          </div>
+        </article>
+
+      </div><!-- /grid-watches -->
+
+      <div class="sec-cta" data-aos="fade-up">
+        <a href="#" class="btn-gold">View All Timepieces <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MARQUEE ══ -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">Swiss Made &nbsp;·&nbsp; Geneva Atelier &nbsp;·&nbsp; COSC Certified &nbsp;·&nbsp; Est. 1905 &nbsp;·&nbsp; Lifetime Warranty &nbsp;·&nbsp; Swiss Made &nbsp;·&nbsp; Geneva Atelier &nbsp;·&nbsp; COSC Certified &nbsp;·&nbsp; Est. 1905 &nbsp;·&nbsp; Lifetime Warranty &nbsp;·&nbsp; Swiss Made &nbsp;·&nbsp; Geneva Atelier &nbsp;·&nbsp; COSC Certified &nbsp;·&nbsp; Est. 1905 &nbsp;·&nbsp; Lifetime Warranty &nbsp;·&nbsp;</div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       ABOUT / HERITAGE
+  ══════════════════════════════════════ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-imgs" data-aos="fade-right">
+          <div class="about-main-img">
+            <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=800&q=90&auto=format&fit=crop" alt="Watchmaker at work"/>
+          </div>
+          <div class="about-sm-img">
+            <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=400&q=90&auto=format&fit=crop" alt="Watch detail"/>
+          </div>
+          <div class="about-badge">
+            <span class="ab-num">120</span>
+            <span class="ab-lbl">Years of<br>Mastery</span>
+          </div>
+        </div>
+
+        <div class="about-body" data-aos="fade-left" data-aos-delay="100">
+          <p class="sec-tag"><i class="fas fa-feather-alt"></i> Our Heritage</p>
+          <h2 class="sec-title">Born from a <em>Passion</em><br>for Perfection</h2>
+          <div class="gold-rule"></div>
+          <p class="about-p">In 1905, master watchmaker Henri Chronos set out with a singular vision — to create timepieces that transcend the ordinary. Each watch was not simply built; it was <strong>sculpted</strong>, movement by movement, with unyielding devotion to the art of precision.</p>
+          <p class="about-p">Today, more than a century later, that same obsession drives every craftsman in our Geneva atelier. Every gear tooth, every sapphire crystal, is held to standards that border on the sacred.</p>
+          <div class="pillars">
+            <div class="pillar"><i class="fas fa-tools"></i><div><h4>Handcrafted</h4><p>850+ hours per timepiece</p></div></div>
+            <div class="pillar"><i class="fas fa-map-marker-alt"></i><div><h4>Swiss Made</h4><p>Geneva, since 1905</p></div></div>
+            <div class="pillar"><i class="fas fa-certificate"></i><div><h4>Certified</h4><p>COSC chronometer precision</p></div></div>
+          </div>
+          <a href="#" class="btn-gold" style="margin-top:2.5rem">Our Full Story <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FEATURES
+  ══════════════════════════════════════ -->
+  <section id="features" class="section features">
+    <div class="container">
+      <div class="sec-head" data-aos="fade-up">
+        <p class="sec-tag"><i class="fas fa-gem"></i> Craftsmanship</p>
+        <h2 class="sec-title">Engineered for <em>Eternity</em></h2>
+      </div>
+      <div class="feat-grid">
+        <div class="feat-card" data-aos="fade-up" data-aos-delay="0">
+          <i class="fas fa-cog feat-icon"></i>
+          <h3>Swiss Movement</h3>
+          <p>In-house calibre, 72-hour power reserve. COSC certified ±2 seconds per day.</p>
+        </div>
+        <div class="feat-card" data-aos="fade-up" data-aos-delay="70">
+          <i class="fas fa-tint feat-icon"></i>
+          <h3>Waterproof 300m</h3>
+          <p>Oyster case hermetically sealed. Tested to 300 metres depth. Always adventure-ready.</p>
+        </div>
+        <div class="feat-card" data-aos="fade-up" data-aos-delay="140">
+          <i class="fas fa-gem feat-icon"></i>
+          <h3>Sapphire Crystal</h3>
+          <p>Scratch-resistant sapphire with anti-reflective coating. Absolute clarity.</p>
+        </div>
+        <div class="feat-card" data-aos="fade-up" data-aos-delay="0">
+          <i class="fas fa-sync-alt feat-icon"></i>
+          <h3>Automatic Movement</h3>
+          <p>Self-winding rotor. Never needs a battery. Powered purely by your motion.</p>
+        </div>
+        <div class="feat-card" data-aos="fade-up" data-aos-delay="70">
+          <i class="fas fa-medal feat-icon"></i>
+          <h3>Luxury Materials</h3>
+          <p>18ct gold, Oystersteel, and ethically sourced diamonds. Only the rarest make the cut.</p>
+        </div>
+        <div class="feat-card" data-aos="fade-up" data-aos-delay="140">
+          <i class="fas fa-shield-alt feat-icon"></i>
+          <h3>Lifetime Warranty</h3>
+          <p>Every Chronos piece carries an unconditional lifetime guarantee. Excellence promised.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       STATS
+  ══════════════════════════════════════ -->
+  <section id="stats" class="section stats">
+    <div class="stats-bg">
+      <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=1920&q=80&auto=format&fit=crop" alt=""/>
+      <div class="stats-ov"></div>
+    </div>
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="0">
+          <div class="snum"><span class="counter" data-target="120">0</span>+</div>
+          <div class="slbl">Years of Excellence</div>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="80">
+          <div class="snum"><span class="counter" data-target="500">0</span>K+</div>
+          <div class="slbl">Global Clients</div>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="160">
+          <div class="snum"><span class="counter" data-target="250">0</span>+</div>
+          <div class="slbl">Unique Models</div>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="240">
+          <div class="snum"><span class="counter" data-target="47">0</span></div>
+          <div class="slbl">Countries Worldwide</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       VIDEO SHOWCASE
+  ══════════════════════════════════════ -->
+  <section class="video-sec">
+    <div class="video-wrap">
+      <img id="vidParallax"
+        src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?w=1920&q=80&auto=format&fit=crop"
+        alt="Watch cinematic"/>
+      <div class="video-ov">
+        <div class="video-body" data-aos="zoom-in">
+          <p class="sec-tag light"><i class="fas fa-play-circle"></i> The Chronos Story</p>
+          <h2 class="video-title">Precision is Not a <em>Coincidence</em></h2>
+          <button class="play-btn" id="playBtn">
+            <div class="play-ring"><i class="fas fa-play"></i></div>
+            <span>Watch the Film</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="videoModal">
+      <div id="modalBg"></div>
+      <div class="modal-box">
+        <button id="modalClose"><i class="fas fa-times"></i></button>
+        <div class="modal-frame"><iframe id="videoFrame" src="" frameborder="0" allowfullscreen></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════════════ -->
+  <section id="testimonials" class="section testimonials">
+    <div class="container">
+      <div class="sec-head" data-aos="fade-up">
+        <p class="sec-tag"><i class="fas fa-quote-left"></i> Client Testimonials</p>
+        <h2 class="sec-title">Words from <em>Connoisseurs</em></h2>
+      </div>
+      <div class="swiper testimonialSwiper" data-aos="fade-up">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide"><div class="tcard">
+            <div class="tquote"><i class="fas fa-quote-left"></i></div>
+            <div class="tstars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"The Perpetual Monarch is not a watch — it is a statement. When I enter a boardroom, it commands the room before I utter a single word. Chronos gave me an identity."</p>
+            <div class="tauthor">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=90&auto=format&fit=crop&crop=face" alt="Alexander Worth"/>
+              <div><h4>Alexander Worth</h4><span>CEO, Worth Capital Group</span></div>
+            </div>
+          </div></div>
+
+          <div class="swiper-slide"><div class="tcard">
+            <div class="tquote"><i class="fas fa-quote-left"></i></div>
+            <div class="tstars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"I have owned watches from every major maison. I say this without reservation: Chronos stands above them all. The finishing on the Submariner Elite is absolute perfection."</p>
+            <div class="tauthor">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=80&q=90&auto=format&fit=crop&crop=face" alt="Isabelle Marchand"/>
+              <div><h4>Isabelle Marchand</h4><span>Watch Collector, Monaco</span></div>
+            </div>
+          </div></div>
+
+          <div class="swiper-slide"><div class="tcard">
+            <div class="tquote"><i class="fas fa-quote-left"></i></div>
+            <div class="tstars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"My GMT Master Jade was a gift I gave myself on my 40th birthday. Every morning I put it on, I am reminded of what I have built. Precision I can feel on my wrist."</p>
+            <div class="tauthor">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=90&auto=format&fit=crop&crop=face" alt="Marcus Osei"/>
+              <div><h4>Marcus Osei</h4><span>Entrepreneur, London</span></div>
+            </div>
+          </div></div>
+
+          <div class="swiper-slide"><div class="tcard">
+            <div class="tquote"><i class="fas fa-quote-left"></i></div>
+            <div class="tstars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"They flew me to Geneva and showed me every step of my watch being created. I did not buy a watch — I witnessed the birth of a future heirloom. Extraordinary."</p>
+            <div class="tauthor">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=90&auto=format&fit=crop&crop=face" alt="Sophia Laurent"/>
+              <div><h4>Sophia Laurent</h4><span>Art Director, Paris</span></div>
+            </div>
+          </div></div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="cinfo" data-aos="fade-right">
+          <p class="sec-tag"><i class="fas fa-envelope"></i> Private Consultation</p>
+          <h2 class="sec-title">Speak With a <em>Connoisseur</em></h2>
+          <p class="cinfo-desc">Our specialists are available to guide you in selecting the perfect timepiece with a personal, white-glove consultation.</p>
+          <div class="cinfo-list">
+            <div class="ci"><div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div><div><h4>Atelier</h4><p>12 Rue de la Paix, Geneva, Switzerland</p></div></div>
+            <div class="ci"><div class="ci-icon"><i class="fas fa-phone-alt"></i></div><div><h4>Private Line</h4><p>+41 22 000 0000</p></div></div>
+            <div class="ci"><div class="ci-icon"><i class="fas fa-envelope"></i></div><div><h4>Email</h4><p>concierge@chronos-watches.com</p></div></div>
+          </div>
+        </div>
+
+        <div class="cform-wrap" data-aos="fade-left" data-aos-delay="100">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="fg"><label>First Name</label><input type="text" id="firstName" placeholder="Alexander"/><span class="fe" id="firstNameError"></span></div>
+              <div class="fg"><label>Last Name</label><input type="text" id="lastName" placeholder="Worth"/><span class="fe" id="lastNameError"></span></div>
+            </div>
+            <div class="fg"><label>Email Address</label><input type="email" id="email" placeholder="alexander@example.com"/><span class="fe" id="emailError"></span></div>
+            <div class="fg">
+              <label>Interest</label>
+              <select id="interest">
+                <option value="">Select your interest...</option>
+                <option>Submariner Series</option><option>Day-Date Prestige</option>
+                <option>Explorer Series</option><option>GMT-Master Series</option>
+                <option>Bespoke Commission</option><option>Private Appointment</option>
+              </select>
+            </div>
+            <div class="fg"><label>Your Message</label><textarea id="message" rows="4" placeholder="Tell us how we may serve you..."></textarea><span class="fe" id="messageError"></span></div>
+            <button type="submit" class="btn-gold full" id="submitBtn">Send Your Inquiry <i class="fas fa-paper-plane"></i></button>
+            <p class="form-ok" id="formSuccess">Thank you. A Chronos specialist will contact you within 24 hours.</p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer>
+    <div class="foot-top">
+      <div class="container">
+        <div class="foot-grid">
+          <div class="fbrand">
+            <div class="flogo"><i class="fas fa-crown"></i> CHRONOS</div>
+            <p>Since 1905, crafting timepieces that transcend generations. Swiss excellence, engineered for eternity.</p>
+            <div class="fsocial">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+              <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+          </div>
+          <div class="fcol">
+            <h4>Collections</h4>
+            <ul>
+              <li><a href="#">Submariner Series</a></li>
+              <li><a href="#">Day-Date Prestige</a></li>
+              <li><a href="#">Explorer Series</a></li>
+              <li><a href="#">GMT-Master Series</a></li>
+              <li><a href="#">Yacht-Master</a></li>
+            </ul>
+          </div>
+          <div class="fcol">
+            <h4>Maison</h4>
+            <ul>
+              <li><a href="#">Our Heritage</a></li>
+              <li><a href="#">Craftsmanship</a></li>
+              <li><a href="#">Geneva Atelier</a></li>
+              <li><a href="#">Philanthropy</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+          <div class="fcol">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#">Bespoke Commission</a></li>
+              <li><a href="#">Watch Servicing</a></li>
+              <li><a href="#">Authentication</a></li>
+              <li><a href="#">Private Events</a></li>
+              <li><a href="#">Gift Wrapping</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div class="container">
+        <p>&copy; 2025 Chronos Timepieces SA, Geneva. All rights reserved.</p>
+        <div class="flegal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backTop"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="index.js"></script>
+  <script src="Auth.js"></script>
+  <script src="product.js"></script>
+</body>
+</html>

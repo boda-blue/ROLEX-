@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CHRONOS | Product</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="index.css"/>
+  <link rel="stylesheet" href="product.css"/>
+  <link rel="stylesheet" href="Auth.css"/>
+</head>
+<body>
+
+  <!-- ══ CURSOR ══ -->
+  <div id="cursorDot"></div>
+  <div id="cursorRing"></div>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><i class="fas fa-crown"></i> CHRONOS</a>
+      <ul class="nav-links">
+        <li><a href="index.html#home"         class="nav-link">Home</a></li>
+        <li><a href="index.html#collection"   class="nav-link">Collection</a></li>
+        <li><a href="index.html#about"        class="nav-link">Heritage</a></li>
+        <li><a href="index.html#features"     class="nav-link">Craftsmanship</a></li>
+        <li><a href="index.html#contact"      class="nav-link">Contact</a></li>
+      </ul>
+      <a href="basket.html" class="nav-basket" id="navBasket">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="basket-count" id="basketCount">0</span>
+      </a>
+      <div id="navAuthArea"></div>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- ══ MOBILE MENU ══ -->
+  <div id="mobileMenu">
+    <ul>
+      <li><a href="index.html"            class="mob-link">Home</a></li>
+      <li><a href="index.html#collection" class="mob-link">Collection</a></li>
+      <li><a href="basket.html"           class="mob-link">Basket</a></li>
+      <li id="mobAuthArea"></li>
+    </ul>
+  </div>
+
+  <!-- ══ PRODUCT PAGE ══ -->
+  <main class="product-page" id="productPage">
+    <div class="container">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right"></i>
+        <a href="index.html#collection">Collection</a>
+        <i class="fas fa-chevron-right"></i>
+        <span id="bcName">—</span>
+      </nav>
+
+      <div class="pd-grid">
+
+        <!-- LEFT — Image -->
+        <div class="pd-gallery">
+          <div class="pd-img-main">
+            <img id="pdMainImg" src="" alt="Watch"/>
+            <div class="pd-img-zoom" id="pdZoom">
+              <i class="fas fa-search-plus"></i>
+            </div>
+          </div>
+          <div class="pd-thumbs" id="pdThumbs"></div>
+        </div>
+
+        <!-- RIGHT — Info -->
+        <div class="pd-info">
+
+          <p class="pd-cat"  id="pdCat">—</p>
+          <h1 class="pd-name" id="pdName">—</h1>
+          <div class="pd-price-row">
+            <span class="pd-price" id="pdPrice">—</span>
+            <span class="pd-badge-tag" id="pdBadge">—</span>
+          </div>
+          <p class="pd-desc" id="pdDesc">—</p>
+
+          <!-- Divider -->
+          <div class="pd-rule"></div>
+
+          <!-- Colour selector -->
+          <div class="pd-section">
+            <p class="pd-label">Select Colour</p>
+            <p class="pd-colour-name" id="colourName">—</p>
+            <div class="pd-colours" id="pdColours"></div>
+          </div>
+
+          <!-- Quantity -->
+          <div class="pd-section">
+            <p class="pd-label">Quantity</p>
+            <div class="pd-qty">
+              <button class="qty-btn" id="qtyMinus"><i class="fas fa-minus"></i></button>
+              <span class="qty-val" id="qtyVal">1</span>
+              <button class="qty-btn" id="qtyPlus"><i class="fas fa-plus"></i></button>
+            </div>
+          </div>
+
+          <!-- Specs -->
+          <div class="pd-specs" id="pdSpecs"></div>
+
+          <!-- Actions -->
+          <div class="pd-actions">
+            <button class="btn-gold pd-add" id="addToBasket">
+              <i class="fas fa-shopping-bag"></i> Add to Basket
+            </button>
+            <button class="pd-wish" id="pdWish">
+              <i class="fas fa-heart"></i>
+            </button>
+          </div>
+
+          <!-- Confirmation -->
+          <div class="pd-confirm" id="pdConfirm">
+            <i class="fas fa-check-circle"></i>
+            Added to your basket — <a href="basket.html">View Basket</a>
+          </div>
+
+          <!-- Guarantees -->
+          <div class="pd-guarantees">
+            <div><i class="fas fa-shield-alt"></i><span>Lifetime Warranty</span></div>
+            <div><i class="fas fa-truck"></i><span>Free White-Glove Delivery</span></div>
+            <div><i class="fas fa-undo"></i><span>30-Day Returns</span></div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ══ FOOTER (minimal) ══ -->
+  <div class="pd-footer-mini">
+    <p>&copy; 2025 Chronos Timepieces SA, Geneva.</p>
+    <a href="index.html">Back to Collection</a>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="Auth.js"></script>
+  <script src="product.js"></script>
+</body>
+</html>

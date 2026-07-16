@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CHRONOS | Basket</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="index.css"/>
+  <link rel="stylesheet" href="product.css"/>
+  <link rel="stylesheet" href="Auth.css"/>
+</head>
+<body>
+
+  <!-- ══ CURSOR ══ -->
+  <div id="cursorDot"></div>
+  <div id="cursorRing"></div>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><i class="fas fa-crown"></i> CHRONOS</a>
+      <ul class="nav-links">
+        <li><a href="index.html"         class="nav-link">Home</a></li>
+        <li><a href="index.html#collection"   class="nav-link">Collection</a></li>
+        <li><a href="index.html#heritage"        class="nav-link">Heritage</a></li>
+        <li><a href="index.html#contact"      class="nav-link">Contact</a></li>
+      </ul>
+      <a href="basket.html" class="nav-basket active-page">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="basket-count" id="basketCount">0</span>
+      </a>
+      <div id="navAuthArea"></div>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- ══ MOBILE MENU ══ -->
+  <div id="mobileMenu">
+    <ul>
+      <li><a href="index.html"            class="mob-link">Home</a></li>
+      <li><a href="index.html#collection" class="mob-link">Collection</a></li>
+      <li><a href="basket.html"           class="mob-link">Basket</a></li>
+      <li id="mobAuthArea"></li>
+    </ul>
+  </div>
+
+  <!-- ══ BASKET PAGE ══ -->
+  <main class="basket-page">
+    <div class="container">
+
+      <div class="basket-header">
+        <h1 class="sec-title">Your <em>Basket</em></h1>
+        <p class="basket-sub">Review your selections before proceeding to payment.</p>
+      </div>
+
+      <!-- Steps -->
+      <div class="basket-steps">
+        <div class="bstep active" id="step1Ind">
+          <div class="bstep-num">1</div><span>Basket</span>
+        </div>
+        <div class="bstep-line"></div>
+        <div class="bstep" id="step2Ind">
+          <div class="bstep-num">2</div><span>Details</span>
+        </div>
+        <div class="bstep-line"></div>
+        <div class="bstep" id="step3Ind">
+          <div class="bstep-num">3</div><span>Payment</span>
+        </div>
+        <div class="bstep-line"></div>
+        <div class="bstep" id="step4Ind">
+          <div class="bstep-num">4</div><span>Confirmed</span>
+        </div>
+      </div>
+
+      <!-- ── STEP 1: BASKET ITEMS ── -->
+      <div class="bstep-panel" id="panelBasket">
+        <div class="basket-grid">
+
+          <!-- Items -->
+          <div class="basket-items" id="basketItems">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Summary -->
+          <div class="basket-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-rows" id="summaryRows"></div>
+            <div class="summary-divider"></div>
+            <div class="summary-total">
+              <span>Total</span>
+              <span id="summaryTotal">$0</span>
+            </div>
+            <button class="btn-gold full" id="toDetailsBtn">
+              Proceed to Details <i class="fas fa-arrow-right"></i>
+            </button>
+            <a href="index.html#collection" class="basket-continue">
+              <i class="fas fa-arrow-left"></i> Continue Shopping
+            </a>
+          </div>
+        </div>
+
+        <!-- Empty state -->
+        <div class="basket-empty" id="basketEmpty">
+          <i class="fas fa-shopping-bag"></i>
+          <h3>Your basket is empty</h3>
+          <p>Discover our collection of extraordinary timepieces.</p>
+          <a href="index.html#collection" class="btn-gold">Browse Collection <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <!-- ── STEP 2: CUSTOMER DETAILS ── -->
+      <div class="bstep-panel hidden" id="panelDetails">
+        <div class="basket-grid">
+          <div class="details-form">
+            <h3>Shipping Details</h3>
+            <div class="form-row">
+              <div class="fg"><label>First Name</label><input type="text" id="detFirst" placeholder="Alexander"/></div>
+              <div class="fg"><label>Last Name</label><input type="text" id="detLast" placeholder="Worth"/></div>
+            </div>
+            <div class="fg"><label>Email Address</label><input type="email" id="detEmail" placeholder="alexander@example.com"/></div>
+            <div class="fg"><label>Phone Number</label><input type="tel" id="detPhone" placeholder="+1 000 000 0000"/></div>
+            <div class="fg"><label>Address Line 1</label><input type="text" id="detAddr1" placeholder="12 Luxury Avenue"/></div>
+            <div class="fg"><label>Address Line 2</label><input type="text" id="detAddr2" placeholder="Suite 100 (optional)"/></div>
+            <div class="form-row">
+              <div class="fg"><label>City</label><input type="text" id="detCity" placeholder="Geneva"/></div>
+              <div class="fg"><label>Postcode</label><input type="text" id="detPost" placeholder="1200"/></div>
+            </div>
+            <div class="fg"><label>Country</label>
+              <select id="detCountry">
+                <option value="">Select country...</option>
+                <option>Switzerland</option><option>United Kingdom</option>
+                <option>United States</option><option>France</option>
+                <option>Germany</option><option>Italy</option>
+                <option>United Arab Emirates</option><option>Saudi Arabia</option>
+                <option>Egypt</option><option>Qatar</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="det-nav">
+              <button class="btn-ghost" id="backToBasket"><i class="fas fa-arrow-left"></i> Back</button>
+              <button class="btn-gold" id="toPaymentBtn">Continue to Payment <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <div class="basket-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-rows" id="summaryRows2"></div>
+            <div class="summary-divider"></div>
+            <div class="summary-total">
+              <span>Total</span><span id="summaryTotal2">$0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── STEP 3: PAYMENT ── -->
+      <div class="bstep-panel hidden" id="panelPayment">
+        <div class="basket-grid">
+          <div class="payment-form">
+            <h3>Payment Details</h3>
+
+            <div class="pay-methods">
+              <button class="pay-method active" data-method="card">
+                <i class="fas fa-credit-card"></i> Credit / Debit Card
+              </button>
+              <button class="pay-method" data-method="bank">
+                <i class="fas fa-university"></i> Bank Transfer
+              </button>
+              <button class="pay-method" data-method="crypto">
+                <i class="fab fa-bitcoin"></i> Crypto
+              </button>
+            </div>
+
+            <!-- Card form -->
+            <div id="methodCard">
+              <div class="card-preview">
+                <div class="card-chip"><i class="fas fa-microchip"></i></div>
+                <div class="card-number-disp" id="cardDisp">•••• •••• •••• ••••</div>
+                <div class="card-bottom">
+                  <div><p class="card-lbl">Card Holder</p><p class="card-val" id="holderDisp">YOUR NAME</p></div>
+                  <div><p class="card-lbl">Expires</p><p class="card-val" id="expiryDisp">MM/YY</p></div>
+                </div>
+              </div>
+
+              <div class="fg">
+                <label>Card Number</label>
+                <div class="card-input-wrap">
+                  <input type="text" id="cardNum" placeholder="1234 5678 9012 3456" maxlength="19"/>
+                  <div class="card-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="fg">
+                <label>Card Holder Name</label>
+                <input type="text" id="cardHolder" placeholder="Alexander Worth"/>
+              </div>
+              <div class="form-row">
+                <div class="fg"><label>Expiry Date</label><input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5"/></div>
+                <div class="fg"><label>CVV</label><input type="text" id="cardCvv" placeholder="•••" maxlength="4"/></div>
+              </div>
+            </div>
+
+            <!-- Bank transfer info -->
+            <div id="methodBank" class="hidden">
+              <div class="bank-info">
+                <p>Please transfer the total amount to the following account. Your order will be confirmed upon receipt.</p>
+                <div class="bank-details">
+                  <div><span>Bank</span><strong>Swiss National Bank</strong></div>
+                  <div><span>Account Name</span><strong>Chronos Timepieces SA</strong></div>
+                  <div><span>IBAN</span><strong>CH56 0483 5012 3456 7800 9</strong></div>
+                  <div><span>BIC / SWIFT</span><strong>POFICHBEXXX</strong></div>
+                  <div><span>Reference</span><strong id="bankRef">CHR-000000</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Crypto info -->
+            <div id="methodCrypto" class="hidden">
+              <div class="bank-info">
+                <p>Send your payment to the wallet address below. Bitcoin (BTC) and Ethereum (ETH) accepted.</p>
+                <div class="bank-details">
+                  <div><span>BTC Address</span><strong class="crypto-addr">1A1zP1eP5QGefi2DMPTfTL5SLmv7Divf</strong></div>
+                  <div><span>ETH Address</span><strong class="crypto-addr">0x742d35Cc6634C0532925a3b844Bc454e4438f44e</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="fg secure-note">
+              <i class="fas fa-lock"></i> Your payment details are encrypted and secure.
+            </div>
+
+            <div class="det-nav">
+              <button class="btn-ghost" id="backToDetails"><i class="fas fa-arrow-left"></i> Back</button>
+              <button class="btn-gold" id="placeOrderBtn">Place Order <i class="fas fa-crown"></i></button>
+            </div>
+          </div>
+
+          <div class="basket-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-rows" id="summaryRows3"></div>
+            <div class="summary-divider"></div>
+            <div class="summary-total">
+              <span>Total</span><span id="summaryTotal3">$0</span>
+            </div>
+            <div class="summary-perks">
+              <div><i class="fas fa-shield-alt"></i> Lifetime Warranty Included</div>
+              <div><i class="fas fa-truck"></i> Free White-Glove Delivery</div>
+              <div><i class="fas fa-gem"></i> Authenticity Certificate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── STEP 4: CONFIRMATION ── -->
+      <div class="bstep-panel hidden" id="panelConfirm">
+        <div class="confirm-wrap">
+          <div class="confirm-icon"><i class="fas fa-check"></i></div>
+          <h2>Order Confirmed</h2>
+          <p>Thank you for your order. A Chronos specialist will contact you within 24 hours to arrange white-glove delivery.</p>
+          <p class="confirm-ref">Order Reference: <strong id="confirmRef">—</strong></p>
+          <a href="index.html" class="btn-gold">Return to Collection <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ══ FOOTER (minimal) ══ -->
+  <div class="pd-footer-mini">
+    <p>&copy; 2025 Chronos Timepieces SA, Geneva.</p>
+    <a href="index.html">Back to Collection</a>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="Auth.js"></script>
+  <script src="product.js"></script>
+</body>
+</html>
